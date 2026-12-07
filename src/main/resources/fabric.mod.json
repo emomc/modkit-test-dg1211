@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "dgtest",
+  "version": "1.0.0",
+  "name": "Datagen Test",
+  "description": "由 EMC ModKit 生成的模组",
+  "authors": ["EMC"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/dgtest/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.emc.dgtest.DatagenTestMod"],
+    "fabric-datagen": ["com.emc.dgtest.datagen.DatagenTestModDataGenerator"]
+  },
+  "mixins": ["dgtest.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
